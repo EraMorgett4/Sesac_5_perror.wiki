@@ -3,7 +3,7 @@
 ## 🏠 Overview
 * [Home](https://github.com/EraMorgett4/Sesac_5_perror/wiki)
 
-## 📋 [기획](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%EA%B8%B0%ED%9A%8D) & 설계
+## 📋 기획 & 설계
 * [기획](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%EA%B8%B0%ED%9A%8D)
 * [DB 설계](https://github.com/EraMorgett4/Sesac_5_perror/wiki/DB-%EC%84%A4%EA%B3%84)
 * [UI 디자인](https://github.com/EraMorgett4/Sesac_5_perror/wiki/UI-%EB%94%94%EC%9E%90%EC%9D%B8)
