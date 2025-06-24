@@ -1,7 +1,7 @@
 # 📚 프로젝트 Wiki
 
 ## 🏠 Overview
-* [[Home](https://github.com/EraMorgett4/Sesac_5_perror/wiki)](Home)
+* [Home](https://github.com/EraMorgett4/Sesac_5_perror/wiki)
 
 ## 📋 기획 & 설계
 * [[기획](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%EA%B8%B0%ED%9A%8D)(기획)]
