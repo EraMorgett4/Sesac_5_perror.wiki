@@ -82,6 +82,23 @@
 
 ---
 
+### 🌿 브랜치 네이밍 규칙
+
+```
+prefix/이름/작업내용
+```
+
+| prefix      | 설명      | 예시                             |
+| ----------- | --------- | -------------------------------- |
+| `feature/`  | 기능 개발 | `feature/sunwoo/kmeans-analysis` |
+| `fix/`      | 버그 수정 | `fix/sunwoo/missing-data`        |
+| `docs/`     | 문서 관련 | `docs/sunwoo/readme-update`      |
+| `refactor/` | 구조 개선 | `refactor/sunwoo/preprocessing`  |
+| `test/`     | 테스트    | `test/sunwoo/model-eval`         |
+| `chore/`    | 설정 작업 | `chore/sunwoo/env-setup`         |
+
+> 모든 작업은 `develop` 브랜치에서 분기하여 Pull Request(PR)로 병합합니다.
+
 ## 5️⃣ 작업 로그 관리 (`log.md`)
 
 - 프로젝트의 작업 흐름과 기여도 추적을 위해 `log.md` 파일을 운영합니다.
