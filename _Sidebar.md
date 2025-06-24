@@ -1,4 +1,4 @@
-# 📚 프로젝트 Wiki
+# 📑 Wiki Navigation
 
 ## 🏠 Overview
 * [Home](https://github.com/EraMorgett4/Sesac_5_perror/wiki)
