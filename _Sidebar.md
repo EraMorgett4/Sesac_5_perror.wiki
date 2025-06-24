@@ -19,4 +19,4 @@
 * [트러블슈팅(Troubleshooting)](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85(Troubleshooting))
 
 ## 임시 공간
-* [개인작업로그](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%E3%85%8E_%EA%B0%9C%EC%9D%B8%EC%9E%91%EC%97%85%EB%A1%9C%EA%B7%B8)
+* [개인작업로그](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%EA%B0%9C%EC%9D%B8%EC%9E%91%EC%97%85%EB%A1%9C%EA%B7%B8)
