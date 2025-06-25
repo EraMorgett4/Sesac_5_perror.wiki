@@ -7,12 +7,12 @@
 
 ## 📑 목차
 
-1. [Pull Request 리뷰 규칙](#1-pull-request-리뷰-규칙)  
-2. [GitHub Projects를 활용한 이슈 관리](#2-github-projects를-활용한-이슈-관리)  
-3. [디렉토리 구조 예시](#3-디렉토리-구조-예시)  
-4. [커밋 메시지 작성 규칙](#4-커밋-메시지-작성-규칙)  
-5. [작업 로그 관리](#5-작업-로그-관리)  
-6. [기타 협업 팁](#6-기타-협업-팁)
+1. [Pull Request 리뷰 규칙](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98(Convention)#1%EF%B8%8F%E2%83%A3-pull-request-%EB%A6%AC%EB%B7%B0-%EA%B7%9C%EC%B9%99)  
+2. [GitHub Projects를 활용한 이슈 관리](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98(Convention)#2%EF%B8%8F%E2%83%A3-%EC%9D%B4%EC%8A%88-%EA%B4%80%EB%A6%AC--github-projects)  
+3. [디렉토리 구조 예시](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98(Convention)#3%EF%B8%8F%E2%83%A3-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0-%EC%98%88%EC%8B%9C)  
+4. [커밋 메시지 작성 규칙](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98(Convention)#4%EF%B8%8F%E2%83%A3-%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%9E%91%EC%84%B1-%EA%B7%9C%EC%B9%99--%ED%83%9C%EA%B7%B8)  
+5. [작업 로그 관리](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98(Convention)#5%EF%B8%8F%E2%83%A3-%EC%9E%91%EC%97%85-%EB%A1%9C%EA%B7%B8-%EA%B4%80%EB%A6%AC-logmd)  
+6. [기타 협업 팁](https://github.com/EraMorgett4/Sesac_5_perror/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98(Convention)#6%EF%B8%8F%E2%83%A3-%EA%B8%B0%ED%83%80-%ED%98%91%EC%97%85-%ED%8C%81)
 
 ---
 
