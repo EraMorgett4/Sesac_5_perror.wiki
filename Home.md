@@ -363,14 +363,6 @@ SECRET_KEY=your_secret_key
    brew services list | grep postgres  # macOS
    ```
 
-### 로그 확인
-```bash
-# 백엔드 로그
-tail -f backend/logs/app.log
-
-# 프론트엔드 개발자 도구
-# F12 > Console 탭에서 확인
-```
 
 ***
 
