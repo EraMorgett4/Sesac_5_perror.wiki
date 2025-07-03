@@ -265,8 +265,8 @@ graph LR
 
 ### 1. 프로젝트 클론
 ```bash
-git clone https://github.com/your-username/sinkhole-safety-app.git
-cd sinkhole-safety-app
+git clone https://github.com/EraMorgett4/Sesac_5_perror.git
+cd Sesac_5_perror
 ```
 
 ### 2. 백엔드 설정
