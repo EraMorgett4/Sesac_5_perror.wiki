@@ -14,14 +14,6 @@
 
 ### 👥 팀 구성원
 
-| 이름   | 역할                                   | GitHub         |
-|--------|----------------------------------------|----------------|
-| 황선우 | 팀장 (Team Leader & Scrum Master)      | [GitHub](https://github.com/EraMorgett4) |
-| 전호연 | 화이팅 (AI Developer)                  | [GitHub](https://github.com/JHY-2222) |
-| 오병주 | 짬타이거마스터 (Full-Stack Developer)  | [GitHub](https://github.com/byungju-oh) |
-| 김영래 | 광장, 전호연억제기 (Data Analyst)      | [GitHub](https://github.com/YounglaeKim2) |
-| 김민영 | 서기, 앉기 (Notion, github Wiki)        | [GitHub](https://github.com/kkkimin) |
-
 |     황선우     |     전호연     |     오병주     |     김영래     |     김민영     |
 |:--------------:|:--------------:|:--------------:|:--------------:|:--------------:|
 | <img src="https://via.placeholder.com/150x150/FF6B6B/FFFFFF?text=HSW" width="110" height="150" /> <br/> **팀장** <br/> (Team Leader & Scrum Master) | <img src="https://via.placeholder.com/110x150/4ECDC4/FFFFFF?text=JHY" width="110" height="150" /> <br/> **화이팅** <br/> (AI Developer) | <img src="https://via.placeholder.com/110x150/45B7D1/FFFFFF?text=OBJ" width="110" height="150" /> <br/> **짬타이거마스터** <br/> (Full-Stack Developer) | <img src="https://via.placeholder.com/110x150/96CEB4/FFFFFF?text=KYR" width="110" height="150" /> <br/> **광장, 전호연억제기** <br/> (Data Analyst) | <img src="https://via.placeholder.com/110x150/FFEAA7/000000?text=KMY" width="110" height="150" /> <br/> **서기, 앉기** <br/> (Notion, github Wiki) |
