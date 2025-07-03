@@ -254,29 +254,125 @@ graph LR
 
 ## 🚀 Quick Start
 
-1. **프로젝트 클론**
+# 🚀 Quick Start
 
+## 📋 사전 요구사항
+- **Python 3.8+**
+- **Node.js 16+**
+- **PostgreSQL** (운영) 또는 **SQLite** (테스트)
+- **Azure 계정** (AI 서비스용)
+- **Git**
+
+## ⚡ 빠른 실행 (테스트 모드)
+
+### 1. 프로젝트 클론
+```bash
+git clone https://github.com/your-username/sinkhole-safety-app.git
+cd sinkhole-safety-app
+```
+
+### 2. 백엔드 설정
+```bash
+cd backend
+
+# 가상환경 생성 및 활성화
+python -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+
+# 의존성 설치
+pip install -r requirements.txt
+
+# 환경변수 설정 (테스트용)
+cp .env.example .env
+echo "TESTING_MODE=true" >> .env
+```
+
+### 3. 프론트엔드 설정
+```bash
+cd ../frontend
+
+# 의존성 설치
+npm install
+```
+
+### 4. 서비스 실행
+```bash
+# 터미널 1: 백엔드 실행
+cd backend
+python main.py
+
+# 터미널 2: 프론트엔드 실행  
+cd frontend
+npm start
+```
+
+### 5. 접속 확인
+- **프론트엔드**: http://localhost:3000
+- **백엔드 API**: http://localhost:8000
+- **API 문서**: http://localhost:8000/docs
+
+## 🔧 전체 설정 (운영 모드)
+
+### 환경변수 설정 (.env)
+```env
+# 데이터베이스 설정
+TESTING_MODE=false
+POSTGRES_HOST=localhost
+POSTGRES_PORT=5432
+POSTGRES_DB=sinkhole_db
+POSTGRES_USER=your_user
+POSTGRES_PASSWORD=your_password
+
+# Azure 서비스 설정
+AZURE_OPENAI_KEY=your_openai_key
+AZURE_OPENAI_ENDPOINT=https://your-resource.openai.azure.com/
+AZURE_OPENAI_DEPLOYMENT=gpt-4
+
+AZURE_SPEECH_KEY=your_speech_key
+AZURE_SPEECH_REGION=koreacentral
+
+AZURE_CUSTOM_VISION_ENDPOINT=https://your-vision.cognitiveservices.azure.com/
+AZURE_CUSTOM_VISION_KEY=your_vision_key
+AZURE_CUSTOM_VISION_PROJECT_ID=your_project_id
+
+# 지도 API
+KAKAO_API_KEY=your_kakao_api_key
+
+# JWT 설정
+SECRET_KEY=your_secret_key
+```
+
+
+## 🚨 문제 해결
+
+### 자주 발생하는 오류
+1. **포트 충돌**: 8000, 3000 포트가 사용 중인 경우
    ```bash
-   git clone [repository-url]
-   cd sinkhole-service
+   lsof -i :8000  # 포트 사용 프로세스 확인
+   kill -9 <PID>  # 프로세스 종료
+   ```
 
-2. **의존성 설치**
-
+2. **Azure 서비스 연결 실패**: API 키와 엔드포인트 확인
    ```bash
-   npm install
-   # 또는 yarn install
+   # 연결 테스트
+   curl -H "Ocp-Apim-Subscription-Key: YOUR_KEY" \
+     "https://your-resource.openai.azure.com/openai/deployments?api-version=2024-02-01"
+   ```
 
-3. **환경 설정**
-
+3. **데이터베이스 연결 실패**: PostgreSQL 서비스 상태 확인
    ```bash
-   cp .env.example .env
-   # 환경 변수 설정
+   sudo systemctl status postgresql  # Ubuntu
+   brew services list | grep postgres  # macOS
+   ```
 
-4. **개발 서버 실행**
+### 로그 확인
+```bash
+# 백엔드 로그
+tail -f backend/logs/app.log
 
-   ```bash
-   npm run dev
-   # 또는 yarn dev
+# 프론트엔드 개발자 도구
+# F12 > Console 탭에서 확인
+```
 
 ***
 
